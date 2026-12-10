@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Deep navy-slate surfaces -->
+    <color name="bg_screen">#0B1120</color>
+    <color name="bg_card">#162033</color>
+    <color name="bg_card_fancy">#172B3A</color>
+    <color name="stroke_card">#334155</color>
+    <color name="stroke_fancy">#34D399</color>
+
+    <!-- Strict Non-Black Text Palette for Dark Mode -->
+    <color name="text_primary">#F1F5F9</color>
+    <color name="text_secondary">#CBD5E1</color>
+    <color name="text_hint">#94A3B8</color>
+
+    <color name="accent_primary">#34D399</color>
+    <color name="accent_secondary">#38BDF8</color>
+    <color name="status_good">#6EE7B7</color>
+    <color name="status_warn">#FBBF24</color>
+    <color name="status_bad">#F87171</color>
+    <color name="btn_text">#0F172A</color>
+</resources>
