@@ -1,7 +1,6 @@
 package com.payflo.app;
 
 import android.os.Bundle;
-import android.widget.Button;
 import android.widget.EditText;
 import android.widget.LinearLayout;
 import android.widget.Toast;
@@ -20,8 +19,7 @@ public class SettingsActivity extends AppCompatActivity {
         LinearLayout card = findViewById(R.id.cardSettings);
         card.setBackgroundResource(store.isFancyMode() ? R.drawable.bg_glass_fancy : R.drawable.bg_card_plain);
 
-        Button btnBack = findViewById(R.id.btnBack);
-        btnBack.setOnClickListener(v -> finish());
+        findViewById(R.id.btnBack).setOnClickListener(v -> finish());
 
         findViewById(R.id.btnToggleTheme).setOnClickListener(v -> {
             boolean next = !store.isDarkMode();
@@ -35,7 +33,7 @@ public class SettingsActivity extends AppCompatActivity {
             boolean next = !store.isFancyMode();
             store.setFancyMode(next);
             card.setBackgroundResource(next ? R.drawable.bg_glass_fancy : R.drawable.bg_card_plain);
-            Toast.makeText(this, next ? "Fancy Mode ON" : "Plain Mode ON", Toast.LENGTH_SHORT).show();
+            Toast.makeText(this, next ? "Fancy Glass Mode ON" : "Plain Mode ON", Toast.LENGTH_SHORT).show();
         });
 
         EditText etBudget = findViewById(R.id.etBudgetLimit);
@@ -45,7 +43,7 @@ public class SettingsActivity extends AppCompatActivity {
                 double val = Double.parseDouble(etBudget.getText().toString().trim());
                 if (val > 0) {
                     store.setBudgetLimit(val);
-                    Toast.makeText(this, "Budget saved", Toast.LENGTH_SHORT).show();
+                    Toast.makeText(this, "Budget limit saved", Toast.LENGTH_SHORT).show();
                 }
             } catch (Exception e) {
                 Toast.makeText(this, "Enter valid number", Toast.LENGTH_SHORT).show();
@@ -58,7 +56,7 @@ public class SettingsActivity extends AppCompatActivity {
             if (p.length() >= 4) {
                 store.setPassword(p);
                 etNewPwd.setText("");
-                Toast.makeText(this, "Personal password updated", Toast.LENGTH_SHORT).show();
+                Toast.makeText(this, "Vault password updated", Toast.LENGTH_SHORT).show();
             } else {
                 Toast.makeText(this, "Minimum 4 characters", Toast.LENGTH_SHORT).show();
             }

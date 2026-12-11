@@ -1,19 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-<color name="bg_screen">#F4F7F6</color>
-<color name="bg_card">#FFFFFF</color>
-<color name="bg_card_fancy">#E8F5F0</color>
-<color name="stroke_card">#CBD5E1</color>
-<color name="stroke_fancy">#10B981</color>
+    <!-- Light Mode: Warm Alabaster, Soft Sage & Deep Slate (Zero #FFFFFF, Zero #000000) -->
+    <color name="bg_screen">#EBF1EE</color>
+    <color name="bg_card">#F4F8F6</color>
+    <color name="bg_card_fancy">#DCECE5</color>
+    <color name="bg_nav">#E1EBE6</color>
+    <color name="stroke_card">#9EB5AB</color>
+    <color name="stroke_fancy">#0D9488</color>
 
-<color name="text_primary">#0F172A</color>
-<color name="text_secondary">#334155</color>
-<color name="text_hint">#64748B</color>
+    <color name="text_primary">#132A24</color>
+    <color name="text_secondary">#2D4A42</color>
+    <color name="text_hint">#527067</color>
 
-<color name="accent_primary">#047857</color>
-<color name="accent_secondary">#0284C7</color>
-<color name="status_good">#059669</color>
-<color name="status_warn">#D97706</color>
-<color name="status_bad">#DC2626</color>
-<color name="btn_text">#FFFFFF</color>
+    <color name="accent_primary">#0F766E</color>
+    <color name="accent_secondary">#B45309</color>
+    <color name="back_btn_bg">#115E59</color>
+    <color name="status_good">#047857</color>
+    <color name="status_warn">#B45309</color>
+    <color name="status_bad">#BE123C</color>
+    <color name="btn_text">#F0FDF9</color>
 </resources>

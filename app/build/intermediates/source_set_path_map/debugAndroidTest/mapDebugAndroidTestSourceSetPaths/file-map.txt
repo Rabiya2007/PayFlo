@@ -1,4 +1,0 @@
-com.payflo.app.test.app-androidTest-0 D:\PayFlo\app\build\generated\res\resValues\androidTest\debug
-com.payflo.app.test.app-mergeDebugAndroidTestResources-1 D:\PayFlo\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
-com.payflo.app.test.app-mergeDebugAndroidTestResources-2 D:\PayFlo\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
-com.payflo.app.test.app-debugAndroidTest-3 D:\PayFlo\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources

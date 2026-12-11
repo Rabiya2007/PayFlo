@@ -39,14 +39,15 @@ public class LockActivity extends AppCompatActivity {
         boolean existing = store.hasPassword();
         if (existing) {
             tvTitle.setText("Unlock PayFlo");
-            tvSub.setText("Enter your personal password or use fingerprint");
+            tvSub.setText("Enter your vault password or verify via biometric sensor");
             etConfirm.setVisibility(View.GONE);
-            btnUnlock.setText("Unlock");
+            btnUnlock.setText("Unlock Vault");
 
             if (BiometricManager.from(this).canAuthenticate(BiometricManager.Authenticators.BIOMETRIC_WEAK)
                     == BiometricManager.BIOMETRIC_SUCCESS) {
                 btnBio.setVisibility(View.VISIBLE);
                 btnBio.setOnClickListener(v -> triggerBiometric());
+                triggerBiometric();
             }
         }
 
@@ -84,8 +85,8 @@ public class LockActivity extends AppCompatActivity {
                     }
                 });
         BiometricPrompt.PromptInfo info = new BiometricPrompt.PromptInfo.Builder()
-                .setTitle("PayFlo Biometric Unlock")
-                .setSubtitle("Verify your identity to access your offline ledger")
+                .setTitle("PayFlo Biometric Security")
+                .setSubtitle("Authenticate to open your offline finance vault")
                 .setNegativeButtonText("Use Password")
                 .build();
         prompt.authenticate(info);
