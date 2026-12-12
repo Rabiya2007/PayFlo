@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PayFlo</string>
+    <string name="vault_title">PayFlo à¤µà¥‰à¤²à¥à¤Ÿ âœ¦</string>
+    <string name="vault_sub_create">à¤…à¤ªà¤¨à¤¾ à¤‘à¤«à¤¼à¤²à¤¾à¤‡à¤¨ à¤µà¥‰à¤²à¥à¤Ÿ à¤ªà¤¾à¤¸à¤µà¤°à¥à¤¡ à¤¬à¤¨à¤¾à¤à¤‚</string>
+    <string name="vault_sub_unlock">à¤…à¤¨à¤²à¥‰à¤• à¤•à¤°à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤ à¤ªà¤¾à¤¸à¤µà¤°à¥à¤¡ à¤¯à¤¾ à¤«à¤¿à¤‚à¤—à¤°à¤ªà¥à¤°à¤¿à¤‚à¤Ÿ à¤•à¤¾ à¤‰à¤ªà¤¯à¥‹à¤— à¤•à¤°à¥‡à¤‚</string>
+    <string name="hint_password">à¤µà¥‰à¤²à¥à¤Ÿ à¤ªà¤¾à¤¸à¤µà¤°à¥à¤¡</string>
+    <string name="hint_confirm">à¤ªà¤¾à¤¸à¤µà¤°à¥à¤¡ à¤•à¥€ à¤ªà¥à¤·à¥à¤Ÿà¤¿ à¤•à¤°à¥‡à¤‚</string>
+    <string name="btn_create_enter">à¤ªà¤¾à¤¸à¤µà¤°à¥à¤¡ à¤¸à¥‡à¤Ÿ à¤•à¤°à¥‡à¤‚ à¤”à¤° à¤ªà¥à¤°à¤µà¥‡à¤¶ à¤•à¤°à¥‡à¤‚</string>
+    <string name="btn_unlock">à¤µà¥‰à¤²à¥à¤Ÿ à¤…à¤¨à¤²à¥‰à¤• à¤•à¤°à¥‡à¤‚</string>
+    <string name="btn_biometric">à¤«à¤¿à¤‚à¤—à¤°à¤ªà¥à¤°à¤¿à¤‚à¤Ÿ à¤…à¤¨à¤²à¥‰à¤•</string>
+    <string name="card_banner_top">PAYFLO â€¢ à¤¬à¤œà¤Ÿ à¤Ÿà¥à¤°à¥ˆà¤•à¤¿à¤‚à¤—</string>
+    <string name="card_banner_bottom">à¤ªà¥à¤°à¤µà¤¾à¤¹ à¤”à¤° à¤¬à¥ˆà¤²à¥‡à¤‚à¤¸</string>
+
+    <string name="mode_fancy">à¤«à¥ˆà¤‚à¤¸à¥€ âœ¦</string>
+    <string name="mode_plain">à¤¸à¤¾à¤¦à¤¾</string>
+    <string name="snapshot_title">à¤µà¤¿à¤¤à¥à¤¤à¥€à¤¯ à¤¸à¤¾à¤°à¤¾à¤‚à¤¶</string>
+    <string name="current_balance">à¤µà¤°à¥à¤¤à¤®à¤¾à¤¨ à¤¬à¥ˆà¤²à¥‡à¤‚à¤¸</string>
+    <string name="total_income">à¤†à¤¯</string>
+    <string name="total_expenses">à¤–à¤°à¥à¤š</string>
+    <string name="calc_note">âœ¦ à¤¸à¤•à¥à¤°à¤¿à¤¯ à¤–à¤¾à¤¤à¥‹à¤‚ à¤¸à¥‡ à¤—à¤£à¤¨à¤¾ à¤•à¥€ à¤—à¤ˆ, à¤†à¤‚à¤¤à¤°à¤¿à¤• à¤Ÿà¥à¤°à¤¾à¤‚à¤¸à¤«à¤° à¤•à¥‹ à¤›à¥‹à¤¡à¤¼à¤•à¤°</string>
+
+    <string name="main_tracking">à¤Ÿà¥à¤°à¥ˆà¤•à¤¿à¤‚à¤— (TRACKING)</string>
+    <string name="main_tracking_desc">à¤²à¥‡à¤œà¤°, à¤®à¤¾à¤¸à¤¿à¤• à¤°à¤¿à¤‚à¤— à¤šà¤¾à¤°à¥à¤Ÿ, à¤¬à¤œà¤Ÿ, à¤–à¤¾à¤¤à¥‡, à¤•à¥ˆà¤²à¥‡à¤‚à¤¡à¤° à¤”à¤° PDF à¤°à¤¿à¤ªà¥‹à¤°à¥à¤Ÿ</string>
+    <string name="main_literacy">à¤µà¤¿à¤¤à¥à¤¤à¥€à¤¯ à¤¸à¤¾à¤•à¥à¤·à¤°à¤¤à¤¾ (LITERACY)</string>
+    <string name="main_literacy_desc">[SYSTEM] à¤²à¤°à¥à¤¨à¤¿à¤‚à¤— à¤Ÿà¥à¤°à¥ˆà¤•à¥à¤¸, à¤•à¥ˆà¤²à¤•à¥à¤²à¥‡à¤Ÿà¤° à¤”à¤° à¤—à¤¾à¤‡à¤¡à¥à¤¸</string>
+
+    <string name="hub_ledger">à¤®à¤¨à¥€ à¤”à¤° à¤²à¥‡à¤œà¤° à¤¹à¤¬</string>
+    <string name="hub_ledger_desc">à¤†à¤¯, à¤–à¤°à¥à¤š, à¤Ÿà¥à¤°à¤¾à¤‚à¤¸à¤«à¤° à¤”à¤° à¤¸à¥à¤ªà¥à¤²à¤¿à¤Ÿà¥à¤¸ â€¢ â‚¹</string>
+    <string name="hub_monthly">à¤®à¤¾à¤¸à¤¿à¤• à¤‡à¤¤à¤¿à¤¹à¤¾à¤¸ à¤”à¤° à¤°à¤¿à¤‚à¤— à¤šà¤¾à¤°à¥à¤Ÿ</string>
+    <string name="hub_monthly_desc">à¤®à¤¹à¥€à¤¨à¥‡ à¤•à¥‡ à¤…à¤¨à¥à¤¸à¤¾à¤° à¤°à¤¿à¤‚à¤— à¤šà¤¾à¤°à¥à¤Ÿ à¤”à¤° à¤¶à¥à¤°à¥‡à¤£à¥€ à¤µà¤¿à¤µà¤°à¤£</string>
+    <string name="hub_budgets">à¤¬à¤œà¤Ÿ à¤”à¤° à¤ªà¥‚à¤°à¥à¤µà¤¾à¤¨à¥à¤®à¤¾à¤¨ à¤¹à¤¬</string>
+    <string name="hub_budgets_desc">à¤¶à¥à¤°à¥‡à¤£à¥€ à¤¸à¥€à¤®à¤¾à¤à¤‚ à¤”à¤° à¤¨à¤•à¤¦à¥€ à¤ªà¥‚à¤°à¥à¤µà¤¾à¤¨à¥à¤®à¤¾à¤¨</string>
+    <string name="hub_accounts">à¤–à¤¾à¤¤à¥‡ à¤”à¤° à¤¸à¤‚à¤ªà¤¤à¥à¤¤à¤¿ à¤¹à¤¬</string>
+    <string name="hub_accounts_desc">à¤¨à¤•à¤¦, à¤¬à¥ˆà¤‚à¤•, FD/RD, à¤²à¥‹à¤¨, à¤•à¤¾à¤°à¥à¤¡ à¤”à¤° à¤¨à¥‡à¤Ÿ à¤µà¤°à¥à¤¥</string>
+    <string name="hub_calendar">à¤•à¥ˆà¤²à¥‡à¤‚à¤¡à¤° à¤”à¤° à¤¬à¤¿à¤² à¤¹à¤¬</string>
+    <string name="hub_calendar_desc">à¤•à¥ˆà¤²à¥‡à¤‚à¤¡à¤° à¤¦à¤¿à¤–à¤¾à¤à¤‚/à¤›à¤¿à¤ªà¤¾à¤à¤‚, EMI à¤”à¤° à¤†à¤µà¤°à¥à¤¤à¥€ à¤¬à¤¿à¤²</string>
+    <string name="hub_records">à¤°à¤¿à¤•à¥‰à¤°à¥à¤¡à¥à¤¸ à¤”à¤° PDF à¤¹à¤¬</string>
+    <string name="hub_records_desc">à¤¸à¥à¤Ÿà¥‡à¤Ÿà¤®à¥‡à¤‚à¤Ÿ à¤‡à¤®à¥à¤ªà¥‹à¤°à¥à¤Ÿ à¤”à¤° à¤‘à¤«à¤¼à¤²à¤¾à¤‡à¤¨ PDF à¤à¤•à¥à¤¸à¤ªà¥‹à¤°à¥à¤Ÿ</string>
+
+    <string name="tab_expenses">à¤–à¤°à¥à¤š</string>
+    <string name="tab_income">à¤†à¤¯</string>
+    <string name="btn_add_entry">+ à¤¨à¤ˆ à¤ªà¥à¤°à¤µà¤¿à¤·à¥à¤Ÿà¤¿ à¤œà¥‹à¤¡à¤¼à¥‡à¤‚</string>
+    <string name="btn_export_pdf">à¤‘à¤«à¤¼à¤²à¤¾à¤‡à¤¨ PDF à¤°à¤¿à¤ªà¥‹à¤°à¥à¤Ÿ à¤à¤•à¥à¤¸à¤ªà¥‹à¤°à¥à¤Ÿ à¤•à¤°à¥‡à¤‚</string>
+    <string name="btn_toggle_cal">à¤•à¥ˆà¤²à¥‡à¤‚à¤¡à¤° à¤¦à¤¿à¤–à¤¾à¤à¤‚ / à¤›à¤¿à¤ªà¤¾à¤à¤‚</string>
+    <string name="settings_title">à¤¸à¥‡à¤Ÿà¤¿à¤‚à¤—à¥à¤¸</string>
+    <string name="toggle_theme">à¤¡à¤¾à¤°à¥à¤• / à¤²à¤¾à¤‡à¤Ÿ à¤¥à¥€à¤® à¤¬à¤¦à¤²à¥‡à¤‚</string>
+    <string name="literacy_phase2_note">[SYSTEM ONLINE] à¤µà¤¿à¤¤à¥à¤¤à¥€à¤¯ à¤¸à¤¾à¤•à¥à¤·à¤°à¤¤à¤¾ à¤¹à¤¬ à¤šà¤°à¤£ 2 à¤•à¥‡ à¤²à¤¿à¤ à¤¤à¥ˆà¤¯à¤¾à¤° à¤¹à¥ˆà¤‚à¥¤</string>
+</resources>

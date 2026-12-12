@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PayFlo</string>
+    <string name="vault_title">PayFlo Vault âœ¦</string>
+    <string name="vault_sub_create">Create your offline vault password</string>
+    <string name="vault_sub_unlock">Enter password or use fingerprint to unlock</string>
+    <string name="hint_password">Vault Password</string>
+    <string name="hint_confirm">Confirm Password</string>
+    <string name="btn_create_enter">Set Password &amp; Enter</string>
+    <string name="btn_unlock">Unlock Vault</string>
+    <string name="btn_biometric">Fingerprint Unlock</string>
+    <string name="card_banner_top">PAYFLO â€¢ BUDGET TRACKING</string>
+    <string name="card_banner_bottom">FLOW &amp; BALANCE</string>
+
+    <string name="mode_fancy">Fancy âœ¦</string>
+    <string name="mode_plain">Plain</string>
+    <string name="snapshot_title">FINANCIAL SNAPSHOT</string>
+    <string name="current_balance">Current Balance</string>
+    <string name="total_income">Income</string>
+    <string name="total_expenses">Expenses</string>
+    <string name="calc_note">âœ¦ Calculated from active accounts, excluding internal transfers</string>
+
+    <string name="main_tracking">TRACKING</string>
+    <string name="main_tracking_desc">Ledger, Monthly Ring History, Budgets, Accounts, Calendar &amp; PDF Reports</string>
+    <string name="main_literacy">LITERACY</string>
+    <string name="main_literacy_desc">[SYSTEM] Learning Tracks, Calculators, Codex &amp; Explainers</string>
+
+    <string name="hub_ledger">Money &amp; Ledger Hub</string>
+    <string name="hub_ledger_desc">Income, Expenses, Transfers &amp; Splits â€¢ â‚¹</string>
+    <string name="hub_monthly">Monthly History &amp; Ring Chart</string>
+    <string name="hub_monthly_desc">Month-by-month donut chart &amp; category breakdown</string>
+    <string name="hub_budgets">Budgets &amp; Forecast Hub</string>
+    <string name="hub_budgets_desc">Category limits, carry-forward &amp; cash forecast</string>
+    <string name="hub_accounts">Accounts &amp; Wealth Hub</string>
+    <string name="hub_accounts_desc">Cash, Bank, FD/RD, Loans, Cards &amp; Net Worth</string>
+    <string name="hub_calendar">Calendar &amp; Bills Hub</string>
+    <string name="hub_calendar_desc">Show/Hide calendar, EMI schedules &amp; recurring bills</string>
+    <string name="hub_records">Records &amp; PDF Hub</string>
+    <string name="hub_records_desc">Import local statement &amp; export offline PDF report</string>
+
+    <string name="tab_expenses">EXPENSES</string>
+    <string name="tab_income">INCOME</string>
+    <string name="btn_add_entry">+ Add Entry</string>
+    <string name="btn_export_pdf">Export Offline PDF Report</string>
+    <string name="btn_toggle_cal">Show / Hide Calendar</string>
+    <string name="settings_title">Settings</string>
+    <string name="toggle_theme">Switch Dark / Light Theme</string>
+    <string name="literacy_phase2_note">[SYSTEM ONLINE] Literacy Hubs (Learning Tracks, Calculators, Glossary &amp; Explainers) ready for Phase 2 expansion.</string>
+</resources>

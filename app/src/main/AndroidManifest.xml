@@ -2,16 +2,20 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
     <uses-permission android:name="android.permission.USE_BIOMETRIC" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="28" />
 
     <application
-        android:allowBackup="true"
-        android:label="PayFlo"
+        android:allowBackup="false"
+        android:icon="@drawable/ic_payflo_emblem"
+        android:roundIcon="@drawable/ic_payflo_emblem"
+        android:label="@string/app_name"
         android:supportsRtl="true"
-        android:theme="@style/Theme.PayFlo">
+        android:theme="@style/Theme.PayFlo.Dark">
 
         <activity
             android:name=".LockActivity"
-            android:exported="true">
+            android:exported="true"
+            android:screenOrientation="portrait">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
@@ -20,14 +24,8 @@
 
         <activity
             android:name=".MainActivity"
-            android:exported="false" />
+            android:exported="false"
+            android:screenOrientation="portrait" />
 
-        <activity
-            android:name=".RecordsHubActivity"
-            android:exported="false" />
-
-        <activity
-            android:name=".SettingsActivity"
-            android:exported="false" />
     </application>
 </manifest>

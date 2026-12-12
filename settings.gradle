@@ -13,4 +13,4 @@ dependencyResolutionManagement {
     }
 }
 rootProject.name = "PayFlo"
-include ':app'
+include(":app")

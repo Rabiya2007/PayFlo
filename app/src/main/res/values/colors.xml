@@ -1,22 +1,24 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Light Mode: Warm Alabaster, Soft Sage & Deep Slate (Zero #FFFFFF, Zero #000000) -->
-    <color name="bg_screen">#EBF1EE</color>
-    <color name="bg_card">#F4F8F6</color>
-    <color name="bg_card_fancy">#DCECE5</color>
-    <color name="bg_nav">#E1EBE6</color>
-    <color name="stroke_card">#9EB5AB</color>
-    <color name="stroke_fancy">#0D9488</color>
+    <!-- DARK MODE: Deep Midnight Indigo & Plum Surfaces + Shining Electric Blue, Amethyst Purple, Fuchsia Pink -->
+    <color name="dark_bg">#110E24</color>
+    <color name="dark_surface">#1A1636</color>
+    <color name="dark_card">#221C47</color>
+    <color name="dark_card_alt">#2A2156</color>
+    <color name="dark_text_primary">#EDE9FE</color>
+    <color name="dark_text_secondary">#B8B0E0</color>
+    <color name="electric_blue">#00C4FF</color>
+    <color name="amethyst_purple">#B565FF</color>
+    <color name="fuchsia_pink">#FF2A85</color>
 
-    <color name="text_primary">#132A24</color>
-    <color name="text_secondary">#2D4A42</color>
-    <color name="text_hint">#527067</color>
-
-    <color name="accent_primary">#0F766E</color>
-    <color name="accent_secondary">#B45309</color>
-    <color name="back_btn_bg">#115E59</color>
-    <color name="status_good">#047857</color>
-    <color name="status_warn">#B45309</color>
-    <color name="status_bad">#BE123C</color>
-    <color name="btn_text">#F0FDF9</color>
+    <!-- LIGHT MODE: Soft Periwinkle & Lilac Mist Surfaces + Sky Blue, Lavender Purple, Rose/Hot Pink -->
+    <color name="light_bg">#EEF2FF</color>
+    <color name="light_surface">#E4E8FF</color>
+    <color name="light_card">#F5F3FF</color>
+    <color name="light_card_alt">#FCE7F3</color>
+    <color name="light_text_primary">#1E163B</color>
+    <color name="light_text_secondary">#4C3F7A</color>
+    <color name="sky_blue">#0EA5E9</color>
+    <color name="lavender_purple">#8B5CF6</color>
+    <color name="rose_pink">#E11D74</color>
 </resources>

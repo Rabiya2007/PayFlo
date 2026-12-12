@@ -1,0 +1,15 @@
+R_DEF: Internal format may change without notice
+local
+color bg_dark
+color bg_light
+color deep_green
+color emerald_accent
+color navy_heading
+color status_amber
+color status_coral
+color status_green
+color text_primary_dark
+color text_primary_light
+drawable bg_card_plain
+drawable bg_glass_fancy
+style Theme.PayFlo

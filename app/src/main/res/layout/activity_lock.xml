@@ -1,89 +1,179 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/lockRoot"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/bg_screen"
-    android:gravity="center"
-    android:orientation="vertical"
-    android:padding="24dp">
+    android:background="@color/dark_bg"
+    android:padding="20dp">
 
+    <!-- Language Switcher Top Right -->
     <LinearLayout
-        android:id="@+id/lockCard"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|end"
+        android:orientation="horizontal"
+        android:background="@drawable/bg_hud_plain_dark"
+        android:padding="4dp">
+
+        <TextView
+            android:id="@+id/btnLangEn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingHorizontal="10dp"
+            android:paddingVertical="6dp"
+            android:text="EN"
+            android:textStyle="bold"
+            android:textColor="@color/electric_blue" />
+
+        <TextView
+            android:id="@+id/btnLangKn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingHorizontal="10dp"
+            android:paddingVertical="6dp"
+            android:text="à²•à²¨à³à²¨à²¡"
+            android:textStyle="bold"
+            android:textColor="@color/amethyst_purple" />
+
+        <TextView
+            android:id="@+id/btnLangHi"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingHorizontal="10dp"
+            android:paddingVertical="6dp"
+            android:text="à¤¹à¤¿à¤¨à¥à¤¦à¥€"
+            android:textStyle="bold"
+            android:textColor="@color/fuchsia_pink" />
+    </LinearLayout>
+
+    <!-- Vault Card -->
+    <LinearLayout
+        android:id="@+id/vaultCard"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:background="@drawable/bg_glass_fancy"
+        android:layout_gravity="center"
         android:orientation="vertical"
-        android:padding="24dp">
+        android:padding="24dp"
+        android:background="@drawable/bg_hud_fancy_dark">
+
+        <ImageView
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_gravity="center_horizontal"
+            android:src="@drawable/ic_payflo_emblem"
+            android:contentDescription="@string/app_name" />
 
         <TextView
+            android:id="@+id/tvVaultTitle"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:background="@drawable/bg_tech_pill"
-            android:paddingHorizontal="12dp"
-            android:paddingVertical="4dp"
-            android:text="âœ¦ ENCRYPTED OFFLINE VAULT"
-            android:textColor="@color/accent_secondary"
-            android:textSize="11sp"
-            android:textStyle="bold" />
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="10dp"
+            android:text="@string/vault_title"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@color/dark_text_primary" />
 
         <TextView
-            android:id="@+id/tvLockTitle"
+            android:id="@+id/tvVaultSub"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginTop="12dp"
-            android:text="PayFlo Access"
-            android:textColor="@color/accent_primary"
-            android:textSize="26sp"
-            android:textStyle="bold" />
-
-        <TextView
-            android:id="@+id/tvLockSubtitle"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
             android:layout_marginTop="6dp"
-            android:text="Set your personal vault password (stored locally)"
-            android:textColor="@color/text_secondary"
-            android:textSize="14sp" />
+            android:text="@string/vault_sub_unlock"
+            android:textSize="13sp"
+            android:textColor="@color/dark_text_secondary" />
 
         <EditText
             android:id="@+id/etPassword"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
+            android:layout_height="48dp"
             android:layout_marginTop="18dp"
-            android:hint="Enter vault password"
+            android:hint="@string/hint_password"
             android:inputType="textPassword"
-            android:textColor="@color/text_primary"
-            android:textColorHint="@color/text_hint" />
+            android:paddingHorizontal="14dp"
+            android:textColor="@color/dark_text_primary"
+            android:textColorHint="@color/dark_text_secondary"
+            android:background="@drawable/bg_hud_plain_dark" />
 
         <EditText
             android:id="@+id/etConfirmPassword"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="10dp"
-            android:hint="Confirm password"
+            android:layout_height="48dp"
+            android:layout_marginTop="12dp"
+            android:hint="@string/hint_confirm"
             android:inputType="textPassword"
-            android:textColor="@color/text_primary"
-            android:textColorHint="@color/text_hint" />
+            android:paddingHorizontal="14dp"
+            android:visibility="gone"
+            android:textColor="@color/dark_text_primary"
+            android:textColorHint="@color/dark_text_secondary"
+            android:background="@drawable/bg_hud_plain_dark" />
 
         <Button
             android:id="@+id/btnUnlock"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
+            android:layout_height="48dp"
             android:layout_marginTop="18dp"
-            android:backgroundTint="@color/accent_primary"
-            android:text="Initialize &amp; Enter"
-            android:textColor="@color/btn_text"
-            android:textStyle="bold" />
+            android:text="@string/btn_unlock"
+            android:textAllCaps="false"
+            android:textStyle="bold"
+            android:textColor="@color/dark_bg"
+            android:backgroundTint="@color/electric_blue" />
 
         <Button
             android:id="@+id/btnBiometric"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
+            android:layout_height="46dp"
             android:layout_marginTop="10dp"
-            android:backgroundTint="@color/accent_secondary"
-            android:text="âœ¦ Biometric / Fingerprint Unlock"
-            android:textColor="@color/btn_text"
+            android:text="@string/btn_biometric"
+            android:textAllCaps="false"
             android:textStyle="bold"
-            android:visibility="gone" />
+            android:textColor="@color/dark_text_primary"
+            android:backgroundTint="@color/amethyst_purple" />
     </LinearLayout>
-</LinearLayout>
+
+    <!-- ONE-TIME SPINNING CARD OVERLAY (Appears ONLY between unlock and Home screen) -->
+    <FrameLayout
+        android:id="@+id/spinCardOverlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone"
+        android:background="@color/dark_bg">
+
+        <FrameLayout
+            android:id="@+id/spinningCardContainer"
+            android:layout_width="250dp"
+            android:layout_height="350dp"
+            android:layout_gravity="center"
+            android:background="@drawable/card_payflo_unlock"
+            android:padding="18dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="top|center_horizontal"
+                android:layout_marginTop="10dp"
+                android:text="@string/card_banner_top"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:textColor="@color/electric_blue" />
+
+            <ImageView
+                android:layout_width="130dp"
+                android:layout_height="130dp"
+                android:layout_gravity="center"
+                android:src="@drawable/ic_payflo_emblem"
+                android:contentDescription="@string/app_name" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="bottom|center_horizontal"
+                android:layout_marginBottom="12dp"
+                android:text="@string/card_banner_bottom"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:textColor="@color/amethyst_purple" />
+        </FrameLayout>
+    </FrameLayout>
+</FrameLayout>

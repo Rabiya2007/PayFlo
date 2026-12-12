@@ -1,1 +1,2 @@
-# PayFlo ProGuard rules
+# Keep PayFlo classes
+-keep class com.rrworks.payflo.** { *; }

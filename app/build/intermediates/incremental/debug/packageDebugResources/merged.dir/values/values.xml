@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_dark">#0D1317</color>
+    <color name="bg_light">#F4F7F5</color>
+    <color name="deep_green">#1B5E20</color>
+    <color name="emerald_accent">#2E7D32</color>
+    <color name="navy_heading">#0F2537</color>
+    <color name="status_amber">#EF6C00</color>
+    <color name="status_coral">#D32F2F</color>
+    <color name="status_green">#1E8E3E</color>
+    <color name="text_primary_dark">#F3F7F9</color>
+    <color name="text_primary_light">#102027</color>
+    <style name="Theme.PayFlo" parent="Theme.Material3.DayNight.NoActionBar"><item name="colorPrimary">@color/deep_green</item><item name="android:windowBackground">@color/bg_light</item><item name="android:textColorPrimary">@color/text_primary_light</item></style>
+</resources>
